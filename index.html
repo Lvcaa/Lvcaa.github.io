@@ -1,8 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Lvcaa</title>
 
 <link rel="stylesheet" href="styles.css">
@@ -10,39 +12,129 @@
 
 <body>
 
-<nav class="navbar">
-  <h1 class="logo">Lvcaa</h1>
+<header class="navbar">
 
-  <ul class="nav-links">
-    <li><a href="#about">About</a></li>
-    <li><a href="#course">Course</a></li>
-    <li><a href="#resources">Resources</a></li>
-  </ul>
+<div class="logo">
+Lvcaa
+</div>
+
+<nav id="nav-menu">
+<a href="#about">About</a>
+<a href="#schedule">Schedule</a>
+<a href="#hands-on">Hands-on</a>
+<a href="#resources">Resources</a>
 </nav>
+
+<button class="menu-button" id="menu-button">
+☰
+</button>
+
+</header>
 
 <main>
 
 <section class="hero">
-<h2>Educational Materials</h2>
-<p>This site hosts educational content and tools.</p>
+
+<h1>
+Educational Resources
+</h1>
+
+<p>
+A minimalist platform for tutorials, courses, and research materials.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#about" class="primary-button">
+Start Here
+</a>
+
+<a href="#schedule" class="secondary-button">
+View Schedule
+</a>
+
+</div>
+
 </section>
 
-<section id="about">
+<section id="about" class="section">
+
 <h2>About</h2>
-<p>Content goes here.</p>
+
+<p>
+TODO: Replace this with a short description of your project or course.
+</p>
+
 </section>
 
-<section id="course">
-<h2>Course</h2>
-<p>Course structure goes here.</p>
+<section id="schedule" class="section">
+
+<h2>Schedule</h2>
+
+<div class="card-grid">
+
+<div class="card">
+<h3>Morning Session</h3>
+<p>TODO: Describe lectures or talks.</p>
+</div>
+
+<div class="card">
+<h3>Afternoon Session</h3>
+<p>TODO: Describe hands-on activities.</p>
+</div>
+
+</div>
+
 </section>
 
-<section id="resources">
+<section id="hands-on" class="section">
+
+<h2>Hands-on Activities</h2>
+
+<div class="card-grid">
+
+<div class="card">
+<h3>Activity 1</h3>
+<p>TODO: Short description.</p>
+</div>
+
+<div class="card">
+<h3>Activity 2</h3>
+<p>TODO: Short description.</p>
+</div>
+
+<div class="card">
+<h3>Activity 3</h3>
+<p>TODO: Short description.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="resources" class="section">
+
 <h2>Resources</h2>
-<p>Links and materials.</p>
+
+<ul class="resource-list">
+
+<li><a href="#">Slides</a></li>
+<li><a href="#">Datasets</a></li>
+<li><a href="#">Software Tools</a></li>
+
+</ul>
+
 </section>
 
 </main>
+
+<footer>
+
+<p>
+© 2026 Lvcaa
+</p>
+
+</footer>
 
 <script src="app.js"></script>
 
